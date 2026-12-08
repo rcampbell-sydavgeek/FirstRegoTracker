@@ -1,4 +1,268 @@
 {
+  "VH-82S": {
+    "added": 1796741464.4801624,
+    "desc": "AS365 N3",
+    "first_registered": "",
+    "hex": null,
+    "icao_type": "",
+    "last_hex_try": 0
+  },
+  "VH-88B": {
+    "added": 1796741464.4801624,
+    "desc": "SKYDIOX10-369D",
+    "first_registered": "",
+    "hex": null,
+    "icao_type": "",
+    "last_hex_try": 0
+  },
+  "VH-88C": {
+    "added": 1796741464.4801624,
+    "desc": "SKYDIOX10-HE3V",
+    "first_registered": "",
+    "hex": null,
+    "icao_type": "",
+    "last_hex_try": 0
+  },
+  "VH-88D": {
+    "added": 1796741464.4801624,
+    "desc": "SKYDIOX10-BS7V",
+    "first_registered": "",
+    "hex": null,
+    "icao_type": "",
+    "last_hex_try": 0
+  },
+  "VH-88E": {
+    "added": 1796741464.4801624,
+    "desc": "SKYDIOX10-S72D",
+    "first_registered": "",
+    "hex": null,
+    "icao_type": "",
+    "last_hex_try": 0
+  },
+  "VH-88F": {
+    "added": 1796741464.4801624,
+    "desc": "SKYDIOX10-3528",
+    "first_registered": "",
+    "hex": null,
+    "icao_type": "",
+    "last_hex_try": 0
+  },
+  "VH-88G": {
+    "added": 1796741464.4801624,
+    "desc": "SKYDIOX10-C9N5",
+    "first_registered": "",
+    "hex": null,
+    "icao_type": "",
+    "last_hex_try": 0
+  },
+  "VH-88H": {
+    "added": 1796741464.4801624,
+    "desc": "SKYDIOX10-3DE5",
+    "first_registered": "",
+    "hex": null,
+    "icao_type": "",
+    "last_hex_try": 0
+  },
+  "VH-8ED": {
+    "added": 1796741464.4801624,
+    "desc": "ERJ 190-100 IGW",
+    "first_registered": "",
+    "hex": null,
+    "icao_type": "",
+    "last_hex_try": 0
+  },
+  "VH-8ZC": {
+    "added": 1796741464.4801624,
+    "desc": "SLING 4 TSi",
+    "first_registered": "",
+    "hex": null,
+    "icao_type": "",
+    "last_hex_try": 0
+  },
+  "VH-A3N": {
+    "added": 1796741464.4801624,
+    "desc": "R44",
+    "first_registered": "",
+    "hex": null,
+    "icao_type": "",
+    "last_hex_try": 0
+  },
+  "VH-AER": {
+    "added": 1796741464.4801624,
+    "desc": "DHC-6 SERIES 400",
+    "first_registered": "",
+    "hex": null,
+    "icao_type": "",
+    "last_hex_try": 0
+  },
+  "VH-AM3": {
+    "added": 1796741464.4801624,
+    "desc": "R66",
+    "first_registered": "",
+    "hex": null,
+    "icao_type": "",
+    "last_hex_try": 0
+  },
+  "VH-AW5": {
+    "added": 1796741464.4801624,
+    "desc": "PC-12/47G",
+    "first_registered": "",
+    "hex": null,
+    "icao_type": "",
+    "last_hex_try": 0
+  },
+  "VH-DAH": {
+    "added": 1796741464.4801624,
+    "desc": "R22 BETA",
+    "first_registered": "",
+    "hex": null,
+    "icao_type": "",
+    "last_hex_try": 0
+  },
+  "VH-DIU": {
+    "added": 1796741464.4801624,
+    "desc": "PC-12/47E",
+    "first_registered": "",
+    "hex": null,
+    "icao_type": "",
+    "last_hex_try": 0
+  },
+  "VH-DTI": {
+    "added": 1796741464.4801624,
+    "desc": "VL-3EH-916",
+    "first_registered": "",
+    "hex": null,
+    "icao_type": "",
+    "last_hex_try": 0
+  },
+  "VH-E88": {
+    "added": 1796741464.4801624,
+    "desc": "DA 50 C",
+    "first_registered": "",
+    "hex": null,
+    "icao_type": "",
+    "last_hex_try": 0
+  },
+  "VH-HSO": {
+    "added": 1796741464.4801624,
+    "desc": "R44",
+    "first_registered": "",
+    "hex": null,
+    "icao_type": "",
+    "last_hex_try": 0
+  },
+  "VH-IVX": {
+    "added": 1796741464.4801624,
+    "desc": "SPITFIRE MK. XIV",
+    "first_registered": "",
+    "hex": null,
+    "icao_type": "",
+    "last_hex_try": 0
+  },
+  "VH-JDL": {
+    "added": 1796741464.4801624,
+    "desc": "R44 II",
+    "first_registered": "",
+    "hex": null,
+    "icao_type": "",
+    "last_hex_try": 0
+  },
+  "VH-JRO": {
+    "added": 1796741464.4801624,
+    "desc": "AS350B2",
+    "first_registered": "",
+    "hex": null,
+    "icao_type": "",
+    "last_hex_try": 0
+  },
+  "VH-KSI": {
+    "added": 1796741464.4801624,
+    "desc": "TBM700",
+    "first_registered": "",
+    "hex": null,
+    "icao_type": "",
+    "last_hex_try": 0
+  },
+  "VH-MSI": {
+    "added": 1796741464.4801624,
+    "desc": "P2012 TRAVELLER",
+    "first_registered": "",
+    "hex": null,
+    "icao_type": "",
+    "last_hex_try": 0
+  },
+  "VH-NXD": {
+    "added": 1796741464.4801624,
+    "desc": "R44",
+    "first_registered": "",
+    "hex": null,
+    "icao_type": "",
+    "last_hex_try": 0
+  },
+  "VH-PSK": {
+    "added": 1796741464.4801624,
+    "desc": "PC-12/47E",
+    "first_registered": "",
+    "hex": null,
+    "icao_type": "",
+    "last_hex_try": 0
+  },
+  "VH-SBK": {
+    "added": 1796741464.4801624,
+    "desc": "PA-28-181",
+    "first_registered": "",
+    "hex": null,
+    "icao_type": "",
+    "last_hex_try": 0
+  },
+  "VH-T85": {
+    "added": 1796741464.4801624,
+    "desc": "P40N5CU",
+    "first_registered": "",
+    "hex": null,
+    "icao_type": "",
+    "last_hex_try": 0
+  },
+  "VH-VCC": {
+    "added": 1796741464.4801624,
+    "desc": "EC135 P3H",
+    "first_registered": "",
+    "hex": null,
+    "icao_type": "",
+    "last_hex_try": 0
+  },
+  "VH-VOW": {
+    "added": 1796741464.4801624,
+    "desc": "R22 BETA",
+    "first_registered": "",
+    "hex": null,
+    "icao_type": "",
+    "last_hex_try": 0
+  },
+  "VH-X47": {
+    "added": 1796741464.4801624,
+    "desc": "R22 BETA",
+    "first_registered": "",
+    "hex": null,
+    "icao_type": "",
+    "last_hex_try": 0
+  },
+  "VH-X4R": {
+    "added": 1796741464.4801624,
+    "desc": "BD-500-1A11",
+    "first_registered": "",
+    "hex": null,
+    "icao_type": "",
+    "last_hex_try": 0
+  },
+  "VH-X4S": {
+    "added": 1796741464.4801624,
+    "desc": "BD-500-1A11",
+    "first_registered": "",
+    "hex": null,
+    "icao_type": "",
+    "last_hex_try": 0
+  },
   "VH-YFF": {
     "added": 1794791693.6675074,
     "desc": "(TEST)",
@@ -6,5 +270,13 @@
     "hex": "7c7a39",
     "icao_type": "",
     "last_hex_try": 1794791693.6675074
+  },
+  "VH-YQV": {
+    "added": 1796741464.4801624,
+    "desc": "R22 BETA",
+    "first_registered": "",
+    "hex": null,
+    "icao_type": "",
+    "last_hex_try": 0
   }
 }
