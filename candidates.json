@@ -5,7 +5,7 @@
     "first_registered": "",
     "hex": null,
     "icao_type": "",
-    "last_hex_try": 0
+    "last_hex_try": 1796778083.901067
   },
   "VH-88B": {
     "added": 1796741464.4801624,
@@ -13,7 +13,7 @@
     "first_registered": "",
     "hex": null,
     "icao_type": "",
-    "last_hex_try": 0
+    "last_hex_try": 1796778083.901067
   },
   "VH-88C": {
     "added": 1796741464.4801624,
@@ -21,7 +21,7 @@
     "first_registered": "",
     "hex": null,
     "icao_type": "",
-    "last_hex_try": 0
+    "last_hex_try": 1796778083.901067
   },
   "VH-88D": {
     "added": 1796741464.4801624,
@@ -29,7 +29,7 @@
     "first_registered": "",
     "hex": null,
     "icao_type": "",
-    "last_hex_try": 0
+    "last_hex_try": 1796778083.901067
   },
   "VH-88E": {
     "added": 1796741464.4801624,
@@ -37,7 +37,7 @@
     "first_registered": "",
     "hex": null,
     "icao_type": "",
-    "last_hex_try": 0
+    "last_hex_try": 1796778083.901067
   },
   "VH-88F": {
     "added": 1796741464.4801624,
@@ -45,7 +45,7 @@
     "first_registered": "",
     "hex": null,
     "icao_type": "",
-    "last_hex_try": 0
+    "last_hex_try": 1796778083.901067
   },
   "VH-88G": {
     "added": 1796741464.4801624,
@@ -53,7 +53,7 @@
     "first_registered": "",
     "hex": null,
     "icao_type": "",
-    "last_hex_try": 0
+    "last_hex_try": 1796778083.901067
   },
   "VH-88H": {
     "added": 1796741464.4801624,
@@ -61,7 +61,7 @@
     "first_registered": "",
     "hex": null,
     "icao_type": "",
-    "last_hex_try": 0
+    "last_hex_try": 1796778083.901067
   },
   "VH-8ED": {
     "added": 1796741464.4801624,
@@ -69,7 +69,7 @@
     "first_registered": "",
     "hex": null,
     "icao_type": "",
-    "last_hex_try": 0
+    "last_hex_try": 1796778083.901067
   },
   "VH-8ZC": {
     "added": 1796741464.4801624,
@@ -77,7 +77,7 @@
     "first_registered": "",
     "hex": null,
     "icao_type": "",
-    "last_hex_try": 0
+    "last_hex_try": 1796778083.901067
   },
   "VH-A3N": {
     "added": 1796741464.4801624,
@@ -85,15 +85,15 @@
     "first_registered": "",
     "hex": null,
     "icao_type": "",
-    "last_hex_try": 0
+    "last_hex_try": 1796778083.901067
   },
   "VH-AER": {
     "added": 1796741464.4801624,
     "desc": "DHC-6 SERIES 400",
     "first_registered": "",
-    "hex": null,
+    "hex": "7c00a1",
     "icao_type": "",
-    "last_hex_try": 0
+    "last_hex_try": 1796778083.901067
   },
   "VH-AM3": {
     "added": 1796741464.4801624,
@@ -101,39 +101,39 @@
     "first_registered": "",
     "hex": null,
     "icao_type": "",
-    "last_hex_try": 0
+    "last_hex_try": 1796778083.901067
   },
   "VH-AW5": {
     "added": 1796741464.4801624,
     "desc": "PC-12/47G",
     "first_registered": "",
-    "hex": null,
+    "hex": "7c0337",
     "icao_type": "",
-    "last_hex_try": 0
+    "last_hex_try": 1796778083.901067
   },
   "VH-DAH": {
     "added": 1796741464.4801624,
     "desc": "R22 BETA",
     "first_registered": "",
-    "hex": null,
+    "hex": "7c0f37",
     "icao_type": "",
-    "last_hex_try": 0
+    "last_hex_try": 1796778083.901067
   },
   "VH-DIU": {
     "added": 1796741464.4801624,
     "desc": "PC-12/47E",
     "first_registered": "",
-    "hex": null,
+    "hex": "7c1064",
     "icao_type": "",
-    "last_hex_try": 0
+    "last_hex_try": 1796778083.901067
   },
   "VH-DTI": {
     "added": 1796741464.4801624,
     "desc": "VL-3EH-916",
     "first_registered": "",
-    "hex": null,
+    "hex": "7c11e4",
     "icao_type": "",
-    "last_hex_try": 0
+    "last_hex_try": 1796778083.901067
   },
   "VH-E88": {
     "added": 1796741464.4801624,
@@ -141,79 +141,79 @@
     "first_registered": "",
     "hex": null,
     "icao_type": "",
-    "last_hex_try": 0
+    "last_hex_try": 1796778083.901067
   },
   "VH-HSO": {
     "added": 1796741464.4801624,
     "desc": "R44",
     "first_registered": "",
-    "hex": null,
+    "hex": "7c2606",
     "icao_type": "",
-    "last_hex_try": 0
+    "last_hex_try": 1796778083.901067
   },
   "VH-IVX": {
     "added": 1796741464.4801624,
     "desc": "SPITFIRE MK. XIV",
     "first_registered": "",
-    "hex": null,
+    "hex": "7c2b8b",
     "icao_type": "",
-    "last_hex_try": 0
+    "last_hex_try": 1796778083.901067
   },
   "VH-JDL": {
     "added": 1796741464.4801624,
     "desc": "R44 II",
     "first_registered": "",
-    "hex": null,
+    "hex": "7c2e07",
     "icao_type": "",
-    "last_hex_try": 0
+    "last_hex_try": 1796778083.901067
   },
   "VH-JRO": {
     "added": 1796741464.4801624,
     "desc": "AS350B2",
     "first_registered": "",
-    "hex": null,
+    "hex": "7c3002",
     "icao_type": "",
-    "last_hex_try": 0
+    "last_hex_try": 1796778083.901067
   },
   "VH-KSI": {
     "added": 1796741464.4801624,
     "desc": "TBM700",
     "first_registered": "",
-    "hex": null,
+    "hex": "7c3530",
     "icao_type": "",
-    "last_hex_try": 0
+    "last_hex_try": 1796778083.901067
   },
   "VH-MSI": {
     "added": 1796741464.4801624,
     "desc": "P2012 TRAVELLER",
     "first_registered": "",
-    "hex": null,
+    "hex": "7c3f50",
     "icao_type": "",
-    "last_hex_try": 0
+    "last_hex_try": 1796778083.901067
   },
   "VH-NXD": {
     "added": 1796741464.4801624,
     "desc": "R44",
     "first_registered": "",
-    "hex": null,
+    "hex": "7c450f",
     "icao_type": "",
-    "last_hex_try": 0
+    "last_hex_try": 1796778083.901067
   },
   "VH-PSK": {
     "added": 1796741464.4801624,
     "desc": "PC-12/47E",
     "first_registered": "",
-    "hex": null,
+    "hex": "7c4e82",
     "icao_type": "",
-    "last_hex_try": 0
+    "last_hex_try": 1796778083.901067
   },
   "VH-SBK": {
     "added": 1796741464.4801624,
     "desc": "PA-28-181",
     "first_registered": "",
-    "hex": null,
+    "hex": "7c5b4e",
     "icao_type": "",
-    "last_hex_try": 0
+    "last_hex_try": 1796778083.901067
   },
   "VH-T85": {
     "added": 1796741464.4801624,
@@ -221,23 +221,23 @@
     "first_registered": "",
     "hex": null,
     "icao_type": "",
-    "last_hex_try": 0
+    "last_hex_try": 1796778083.901067
   },
   "VH-VCC": {
     "added": 1796741464.4801624,
     "desc": "EC135 P3H",
     "first_registered": "",
-    "hex": null,
+    "hex": "7c6a9a",
     "icao_type": "",
-    "last_hex_try": 0
+    "last_hex_try": 1796778083.901067
   },
   "VH-VOW": {
     "added": 1796741464.4801624,
     "desc": "R22 BETA",
     "first_registered": "",
-    "hex": null,
+    "hex": "7c6c5e",
     "icao_type": "",
-    "last_hex_try": 0
+    "last_hex_try": 1796778083.901067
   },
   "VH-X47": {
     "added": 1796741464.4801624,
@@ -245,15 +245,15 @@
     "first_registered": "",
     "hex": null,
     "icao_type": "",
-    "last_hex_try": 0
+    "last_hex_try": 1796778083.901067
   },
   "VH-X4R": {
     "added": 1796741464.4801624,
     "desc": "BD-500-1A11",
     "first_registered": "",
-    "hex": null,
+    "hex": "7c78b9",
     "icao_type": "",
-    "last_hex_try": 0
+    "last_hex_try": 1796778083.901067
   },
   "VH-X4S": {
     "added": 1796741464.4801624,
@@ -261,7 +261,7 @@
     "first_registered": "",
     "hex": null,
     "icao_type": "",
-    "last_hex_try": 0
+    "last_hex_try": 1796778083.901067
   },
   "VH-YFF": {
     "added": 1794791693.6675074,
@@ -275,8 +275,8 @@
     "added": 1796741464.4801624,
     "desc": "R22 BETA",
     "first_registered": "",
-    "hex": null,
+    "hex": "7c7bd5",
     "icao_type": "",
-    "last_hex_try": 0
+    "last_hex_try": 1796778083.901067
   }
 }
